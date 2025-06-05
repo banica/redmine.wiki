@@ -1,0 +1,1 @@
+# Install Redmine using Debian 12 in Virtual Box
