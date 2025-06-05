@@ -14,5 +14,7 @@ Install redmine using Linux mint:
 
 Tutorials
 https://www.redmine.org/projects/redmine/wiki/RedmineInstall
+
 https://idroot.us/install-redmine-ubuntu-24-04/#google_vignette 
+
 https://geekalicious.pt/en/continuous-integration/install-redmine-2-6-1-linux-mint-integrate-with-git-ci-server/
